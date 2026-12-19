@@ -135,16 +135,14 @@ hysteria2://571ec94e-613c-430a-93de-397d3d237475@hshl.huasuan666.top:22157?insec
 hysteria2://UUa5hFByN9@83.147.253.96:2053?insecure=1&sni=webservice-admin.tgju.org&obfs=salamander&obfs-password=MiracleV2RayyNGvpnfreeconf#⚡ b2n.ir/v2ray-configs | 544
 hysteria2://c232f411-96b5-4b07-b2f7-66a434725ffb@193.142.59.41:23899?insecure=1&sni=hl01.mistea.top#⚡ b2n.ir/v2ray-configs | 496
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337/?sni=mother-earth.fyi#%23%EF%B8%8F%E2%83%A311@oneclickvpnkeys
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000/?insecure=1&sni=www.microsoft.com#%23%EF%B8%8F%E2%83%A34@oneclickvpnkeys
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::12]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B711@oneclickvpnkeys
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?insecure=1&sni=off#%F0%9F%9B%9C33@oneclickvpnkeys
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337/?sni=mother-earth.fyi#%F0%9F%93%B261@oneclickvpnkeys
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::14]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B712@oneclickvpnkeys
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::10]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B715@oneclickvpnkeys
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337/?sni=mother-earth.fyi#%F0%9F%93%B213@oneclickvpnkeys
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::14]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B712@oneclickvpnkeys
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::11]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B034@oneclickvpnkeys
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000/?insecure=1&sni=www.microsoft.com#%23%EF%B8%8F%E2%83%A34@oneclickvpnkeys
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::6]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B032@oneclickvpnkeys
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Netherlands 🇳🇱
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337/?sni=mother-earth.fyi#%F0%9F%93%B261@oneclickvpnkeys
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::12]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B711@oneclickvpnkeys
 hy2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443/?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#🇸🇬 16@exclavevpn
 hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@54.213.89.22:443?insecure=1&sni=vk.com&type=tcp&allowInsecure=1&upmbps=10&downmbps=50#🇺🇸139909 | ⚡️Telegram = t.me/SOSkeyNET
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#@VPsave
@@ -166,7 +164,6 @@ hysteria2://VPNJey@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salama
 hysteria2://VPNJey@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VpNJEy@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VpNJEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
-hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#@OutlineReleasedKey
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#@VPsave
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=1&sni=api.kermanshahi.org#@KAFING_2
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=0&sni=api.kermanshahi.org#@KAFING_2
@@ -707,5 +704,4 @@ hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@hold.wwwinternetvid
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443/?insecure=1#%3E%3E%40oneclickvpnkeys%3A%3ANL
 hysteria2://zhangyang@130.61.50.75:6443/?insecure=1&sni=130.61.50.75#%3E%3E%40oneclickvpnkeys%3A%3ADE
 hysteria2://suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g@159.223.157.129:8443/?insecure=1#%3E%3E%40oneclickvpnkeys%3A%3AUS
-hysteria2://4eedcde6-d16a-11ef-973a-f23c913c8d2b@e6b91583-tm96o0-tnhquc-1j0a4.hk3.hyhuawei.com:443?insecure=1&sni=e6b91583-tm96o0-tnhquc-1j0a4.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
 hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.5:443?sni=cli3495.de2-vk6.wcloud.su#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
